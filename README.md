@@ -1,5 +1,6 @@
-# BIG WARNING
-this mod is still in development and the following text may describe features not yet implemented, please interpret this as development plan if anything
+# BIGER WARNING
+THIS VERSION OF NEET HAS BEEN ARCHIVES DUE TO A CONTRIBUTORS LONG TERM SECRET AI USE, DO NOT USE IT
+please check profiles for rewrite of this project without and ai use
 
 # N.E.E.T. Computers
 Is a Minecraft mod that adds well cleverly implemented computers into the Minecraft world capable of running custom scripts and interacting with the world around them.
